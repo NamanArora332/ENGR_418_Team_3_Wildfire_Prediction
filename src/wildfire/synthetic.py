@@ -46,6 +46,7 @@ def make_year(year: int, n: int = 2000, seed: int = 0) -> pd.DataFrame:
         "LONGITUDE": rng.uniform(-124, -103, n),
         "STATE": rng.choice(STATES, n),
         "OWNER_DESCR": rng.choice(["USFS", "PRIVATE", "BLM"], n),
+        "SOURCE_SYSTEM_TYPE": np.where(size > 300, rng.choice(["INTERAGCY", "FED"], n), rng.choice(["FED", "NONFED"], n)),
         "Elevation": rng.uniform(0, 3000, n),
         "Slope": slope,
         "Aspect": rng.uniform(0, 360, n),
