@@ -1,0 +1,7 @@
+model,inputs,macro_F1,large_recall,large_precision,accuracy,log_loss
+Majority class (always Small),0,0.3192,0.0,0.0,0.9187,1.3101
+"Coffield-style tree (vpd + NDVI-1day, 4 leaves)",2,0.2331,0.6906,0.0296,0.4637,1.0772
+"Tuned tree, All 107 {'max_leaf_nodes': 256, 'min_samples_leaf': 1, 'criterion': 'gini'}",107,0.3988,0.5236,0.0987,0.6968,0.7004
+"Best tree, All 107 (leaves=256, gini)",107,0.3988,0.5236,0.0987,,
+"Best tree, Core 20 (leaves=1024, gini)",20,0.3679,0.4039,0.0829,,
+"Best tree, Coffield 2 (leaves=16, entropy)",2,0.2878,0.4864,0.0323,,

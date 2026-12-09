@@ -14,3 +14,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Trained model files are large; they can be rebuilt by running the notebooks
+*.joblib

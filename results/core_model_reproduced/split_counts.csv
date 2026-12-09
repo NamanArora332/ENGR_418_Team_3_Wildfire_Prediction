@@ -1,0 +1,4 @@
+split,Small,Medium,Large,total
+train,136913,8974,3054,148941
+validation,61555,3943,1503,67001
+test,53784,3442,1074,58300
