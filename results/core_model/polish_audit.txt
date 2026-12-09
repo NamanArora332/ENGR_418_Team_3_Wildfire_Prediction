@@ -1,0 +1,6 @@
+Polish pass, 2026-12-05
+Input Parquet and column policy SHA-256 match recorded metadata.
+Confusion matrix total = 58300; macro-F1, Large recall, Large precision and accuracy independently recomputed from stored counts and match model_metrics.csv.
+No model retraining in polish pass; standard PyArrow reproduction pending.
+Core-model unit tests rerun during polish: 3 passed.
+Public overlay: local filesystem paths redacted in text logs.

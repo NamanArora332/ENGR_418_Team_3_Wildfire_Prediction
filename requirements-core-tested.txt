@@ -1,0 +1,10 @@
+# Tested core-model runtime (PyArrow standard input route not available during original run)
+numpy>=1.26
+pandas==2.2.3
+scikit-learn==1.8.0
+xgboost==3.1.3
+pyarrow>=14
+matplotlib>=3.7
+scipy>=1.11
+shap>=0.46
+pytest>=7
